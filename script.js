@@ -514,6 +514,7 @@
   }
 
   function initAccounts() {
+    if (!document.getElementById('groomAccountList')) return; // 계좌 섹션 없는 버전
     renderAccounts(CONFIG.accounts.groom, 'groomAccountList');
     renderAccounts(CONFIG.accounts.bride, 'brideAccountList');
 
