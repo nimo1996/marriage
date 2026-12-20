@@ -64,7 +64,7 @@ const CONFIG = {
   // ── 마음 전하실 곳 ──
   accounts: {
     groom: [
-      { role: "신랑", name: "이동혁", bank: "국민은행", number: "933502-00-65846" },
+      { role: "신랑", name: "이동혁", bank: "국민은행", number: "933502-00-658646" },
       { role: "어머니", name: "이명오", bank: "국민은행", number: "27221-0054-374" }
     ],
     bride: [
